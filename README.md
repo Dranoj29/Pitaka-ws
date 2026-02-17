@@ -33,7 +33,7 @@
   ./gradlew bootRun
   ```
 
-  - TO vissualize API using swagger visit visit http://localhost:8080/swagger-ui.html 
+  - TO vissualize API using swagger visit http://localhost:8080/swagger-ui.html 
   - The service will start on the default port `8080`.
   - To change the port, update the `server.port` property in the `application.properties` file.
 
